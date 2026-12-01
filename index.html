@@ -23,6 +23,7 @@ p { margin: .6rem 0; }
 .muted { color: var(--muted); }
 a { color: var(--accent); text-underline-offset: 3px; }
 .button { display: inline-block; margin-top: 1.5rem; padding: .6rem 1.1rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; } .actions .button { margin-top: 0; }
 .button:hover { border-color: var(--accent); }
 footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; text-align: center; }
 @media (max-width: 480px) { body { padding: 1.25rem .75rem; } main { padding: 1.75rem 1.25rem; } h1 { font-size: 1.6rem; } }
@@ -35,7 +36,7 @@ footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; text-align:
 <h1>Gmail Emacs Sync</h1>
 <p class="lead">This is an internal app for syncing Gmail with Emacs only.</p>
 <p class="muted">It is not offered to the public and does not accept new users.</p>
-<a class="button" href="privacy/">Privacy policy</a>
+<div class="actions"><a class="button" href="privacy/">Privacy policy</a><a class="button" href="terms/">Terms of service</a></div>
 </main>
 <footer>Gmail Emacs Sync · Internal use only</footer>
 </body>
